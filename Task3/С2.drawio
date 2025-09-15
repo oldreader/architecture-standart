@@ -1,0 +1,167 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 YaBrowser/25.8.0.0 Safari/537.36" version="28.2.1">
+  <diagram name="Page-1" id="sqytUlHRKsskXsd8DLHW">
+    <mxGraphModel dx="1343" dy="754" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="4rLq8Yx-IRY9oKg1ClHN-27" target="4rLq8Yx-IRY9oKg1ClHN-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-34" value="Отправка заявки" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="4rLq8Yx-IRY9oKg1ClHN-33">
+          <mxGeometry x="0.0313" y="3" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-27" value="&lt;div&gt;&lt;font style=&quot;font-family: Arial; color: rgb(0, 0, 0); direction: ltr; letter-spacing: 0px; line-height: 120%; opacity: 1;&quot;&gt;Backend for frontend&lt;br&gt;ASP.NET&lt;/font&gt;&lt;/div&gt;" style="verticalAlign=middle;align=center;overflow=width;vsdxID=5;fillColor=#e3ebff;gradientColor=none;shape=stencil(vVNBDsIgEHwNRwxCjHqu+g9iaUtEaBa09fdSwdpi9dBDb8vOwOwsGcQyW/FaIEqsA3MRjcxdhdgBUSp1JUA6XyF2RCwrDIgSzE3n4VzzjtlVV3PvXmjDPdLdoOQRTrvtavNqnAKXw9mDELkBIhDJaxrJZIy/YRLfbjFvpcVgHHfS6JGu4lAK7GVwoXg5gmwjRP3VjoMpqQcm9tPKs0z0Y6crWcBHqt0PN8tJspXFfmNKdpaBH8tYwML/VPjiE6dCKhXSOMTT+PlWiC47PgE=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1290" y="700" width="211" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="4rLq8Yx-IRY9oKg1ClHN-23" target="4rLq8Yx-IRY9oKg1ClHN-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-2" value="&lt;div&gt;&lt;font style=&quot;font-family: Arial; color: rgb(0, 0, 0); direction: ltr; letter-spacing: 0px; line-height: 120%; opacity: 1;&quot;&gt;Сайт&lt;br&gt;React&lt;/font&gt;&lt;/div&gt;" style="verticalAlign=middle;align=center;overflow=width;vsdxID=5;fillColor=#e3ebff;gradientColor=none;shape=stencil(vVNBDsIgEHwNRwxCjHqu+g9iaUtEaBa09fdSwdpi9dBDb8vOwOwsGcQyW/FaIEqsA3MRjcxdhdgBUSp1JUA6XyF2RCwrDIgSzE3n4VzzjtlVV3PvXmjDPdLdoOQRTrvtavNqnAKXw9mDELkBIhDJaxrJZIy/YRLfbjFvpcVgHHfS6JGu4lAK7GVwoXg5gmwjRP3VjoMpqQcm9tPKs0z0Y6crWcBHqt0PN8tJspXFfmNKdpaBH8tYwML/VPjiE6dCKhXSOMTT+PlWiC47PgE=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="934" y="680" width="211" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" edge="1" parent="1" source="4rLq8Yx-IRY9oKg1ClHN-5" target="4rLq8Yx-IRY9oKg1ClHN-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-4" value="Подавать заявку на новый депозит с ФИО и телефоном для нового клиента" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=1;points=[];whiteSpace=wrap;movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1" connectable="0" parent="4rLq8Yx-IRY9oKg1ClHN-3">
+          <mxGeometry x="0.0077" y="-2" relative="1" as="geometry">
+            <mxPoint x="-1" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-5" value="Клиент" style="shape=actor;whiteSpace=wrap;html=1;labelPosition=center;verticalLabelPosition=bottom;align=center;verticalAlign=top;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="634" y="692" width="40" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-6" value="&lt;div&gt;&lt;font style=&quot;font-family: Arial; color: rgb(0, 0, 0); direction: ltr; letter-spacing: 0px; line-height: 120%; opacity: 1;&quot;&gt;АРМ&lt;br&gt;&lt;/font&gt;&lt;/div&gt;" style="verticalAlign=middle;align=center;overflow=width;vsdxID=5;fillColor=#e3ebff;gradientColor=none;shape=stencil(vVNBDsIgEHwNRwxCjHqu+g9iaUtEaBa09fdSwdpi9dBDb8vOwOwsGcQyW/FaIEqsA3MRjcxdhdgBUSp1JUA6XyF2RCwrDIgSzE3n4VzzjtlVV3PvXmjDPdLdoOQRTrvtavNqnAKXw9mDELkBIhDJaxrJZIy/YRLfbjFvpcVgHHfS6JGu4lAK7GVwoXg5gmwjRP3VjoMpqQcm9tPKs0z0Y6crWcBHqt0PN8tJspXFfmNKdpaBH8tYwML/VPjiE6dCKhXSOMTT+PlWiC47PgE=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="934" y="960" width="211" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;exitX=0.014;exitY=0.567;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="4rLq8Yx-IRY9oKg1ClHN-6" target="4rLq8Yx-IRY9oKg1ClHN-11">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1134" y="770" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-8" value="Видит новую зарегистрированную заявку. Подтверждает заявку.&amp;nbsp;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];whiteSpace=wrap;" vertex="1" connectable="0" parent="4rLq8Yx-IRY9oKg1ClHN-7">
+          <mxGeometry x="0.0814" y="2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="4rLq8Yx-IRY9oKg1ClHN-11" target="4rLq8Yx-IRY9oKg1ClHN-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-10" value="Звонит клиенту для посещения офиса" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="4rLq8Yx-IRY9oKg1ClHN-9">
+          <mxGeometry x="0.093" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-11" value="Менеджер кол-центра" style="shape=actor;whiteSpace=wrap;html=1;labelPosition=center;verticalLabelPosition=bottom;align=center;verticalAlign=top;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="634" y="980" width="40" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="4rLq8Yx-IRY9oKg1ClHN-14" target="4rLq8Yx-IRY9oKg1ClHN-19">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="654" y="1150" />
+              <mxPoint x="410" y="1150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-13" value="Передает документы на подпись" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="4rLq8Yx-IRY9oKg1ClHN-12">
+          <mxGeometry x="-0.0071" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-14" value="Менеджер бэкофиса" style="shape=actor;whiteSpace=wrap;html=1;labelPosition=center;verticalLabelPosition=bottom;align=center;verticalAlign=top;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="634" y="1170" width="40" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.49;entryY=1.003;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="4rLq8Yx-IRY9oKg1ClHN-14" target="4rLq8Yx-IRY9oKg1ClHN-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-16" value="Распечатывает документы договора.&lt;br&gt;Загружает подписанные документы" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="4rLq8Yx-IRY9oKg1ClHN-15">
+          <mxGeometry x="-0.414" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="4rLq8Yx-IRY9oKg1ClHN-19" target="4rLq8Yx-IRY9oKg1ClHN-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-18" value="Сообщает о заявке/&lt;br&gt;Подписывает документы&amp;nbsp;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="4rLq8Yx-IRY9oKg1ClHN-17">
+          <mxGeometry x="-0.159" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-19" value="Клиент" style="shape=actor;whiteSpace=wrap;html=1;labelPosition=center;verticalLabelPosition=bottom;align=center;verticalAlign=top;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="390" y="1170" width="40" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-20" value="&lt;div&gt;&lt;font style=&quot;font-family: Arial; color: rgb(0, 0, 0); direction: ltr; letter-spacing: 0px; line-height: 120%; opacity: 1;&quot;&gt;Backend for frontend&lt;br&gt;ASP.NET&lt;/font&gt;&lt;/div&gt;" style="verticalAlign=middle;align=center;overflow=width;vsdxID=5;fillColor=#e3ebff;gradientColor=none;shape=stencil(vVNBDsIgEHwNRwxCjHqu+g9iaUtEaBa09fdSwdpi9dBDb8vOwOwsGcQyW/FaIEqsA3MRjcxdhdgBUSp1JUA6XyF2RCwrDIgSzE3n4VzzjtlVV3PvXmjDPdLdoOQRTrvtavNqnAKXw9mDELkBIhDJaxrJZIy/YRLfbjFvpcVgHHfS6JGu4lAK7GVwoXg5gmwjRP3VjoMpqQcm9tPKs0z0Y6crWcBHqt0PN8tJspXFfmNKdpaBH8tYwML/VPjiE6dCKhXSOMTT+PlWiC47PgE=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1270" y="680" width="211" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-24" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="4rLq8Yx-IRY9oKg1ClHN-2" target="4rLq8Yx-IRY9oKg1ClHN-23">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1145" y="722" as="sourcePoint" />
+            <mxPoint x="1270" y="722" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-23" value="Подавать заявку на новый депозит с ФИО и телефоном для нового клиента" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=1;points=[];whiteSpace=wrap;movable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1" connectable="0" parent="1">
+          <mxGeometry x="1210" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-25" value="" style="shape=image;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHN0cm9rZS13aWR0aD0iLjUwMSIgc3Ryb2tlLWxpbmVqb2luPSJiZXZlbCIgZmlsbC1ydWxlPSJldmVub2RkIiBvdmVyZmxvdz0idmlzaWJsZSIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiB2aWV3Qm94PSIwIDAgMzIgMzIiPjxjaXJjbGUgdHJhbnNmb3JtPSJtYXRyaXgoMCAtMSAtMSAwIDAgMCkiIGZpbGw9IiM1MjgyZmYiIGN4PSItMTYiIGN5PSItMTYiIHI9IjE2IiBmb250LXNpemU9IjE2IiBmb250LWZhbWlseT0iVGltZXMgTmV3IFJvbWFuIi8+PHBhdGggZD0iTTguMDU2IDIwbDIuMDg0LTkuMDAyaDIuMjA3bDIuMDc3IDkuMDAxaC0xLjgxNmwtLjM2My0xLjk0NUgxMC4yNWwtLjM3NyAxLjk0NWgtLjkwNHptMy4yMDMtNy4zMThsLS43NiA0LjAzMWgxLjUwNWwtLjc0NC00LjAzek0xNS4zNTkgMjB2LTkuMDAyaDIuMjUyYzEuMDQ0IDAgMS43ODguMjA0IDIuMjMzLjYxMi40NDUuNDA4LjY2OCAxLjA5LjY2OCAyLjA0OCAwIDEuMDg0LS4yMjQgMS44MTUtLjY3NSAyLjE5MS0uNDQ5LjM3Ni0xLjMyMS41NjQtMi42MTYuNTY0aC0uMjUzVjIwem0zLjIyNC01LjIxNGMuMTc3LS4xODIuMjY2LS41NS4yNjYtMS4xMDIgMC0uNTE2LS4wOTItLjg2Ni0uMjc2LTEuMDUzLS4xODUtLjE4OC0uNTMzLS4yOC0xLjA0Ni0uMjhoLS41NTl2Mi43MWguNTU5Yy41MjYgMCAuODc4LS4wOSAxLjA1Ni0uMjc1ek0yMiAyMHYtOS4wMDJoMS43OTJ2OS4wMDFIMjIuOXoiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtZmFtaWx5PSJUaW1lcyBOZXcgUm9tYW4iIGZpbGw9IiNmZmYiIGZpbGwtcnVsZT0ibm9uemVybyIvPjwvc3ZnPg==;" vertex="1" parent="1">
+          <mxGeometry x="1270" y="680" width="32" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-28" value="&lt;div&gt;&lt;font face=&quot;Arial&quot;&gt;Кэш для ставок&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-family: Arial; color: rgb(0, 0, 0); direction: ltr; letter-spacing: 0px; line-height: 120%; opacity: 1;&quot;&gt;Redis&lt;br&gt;&lt;/font&gt;&lt;/div&gt;" style="verticalAlign=middle;align=center;overflow=width;vsdxID=5;fillColor=#e3ebff;gradientColor=none;shape=stencil(vVNBDsIgEHwNRwxCjHqu+g9iaUtEaBa09fdSwdpi9dBDb8vOwOwsGcQyW/FaIEqsA3MRjcxdhdgBUSp1JUA6XyF2RCwrDIgSzE3n4VzzjtlVV3PvXmjDPdLdoOQRTrvtavNqnAKXw9mDELkBIhDJaxrJZIy/YRLfbjFvpcVgHHfS6JGu4lAK7GVwoXg5gmwjRP3VjoMpqQcm9tPKs0z0Y6crWcBHqt0PN8tJspXFfmNKdpaBH8tYwML/VPjiE6dCKhXSOMTT+PlWiC47PgE=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1220" y="860" width="211" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.522;entryY=-0.004;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="4rLq8Yx-IRY9oKg1ClHN-27" target="4rLq8Yx-IRY9oKg1ClHN-28">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1396" y="830" />
+              <mxPoint x="1330" y="830" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-30" value="Kafka" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.direct_data;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1501" y="884" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.517;entryY=-0.003;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="4rLq8Yx-IRY9oKg1ClHN-27" target="4rLq8Yx-IRY9oKg1ClHN-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1396" y="830" />
+              <mxPoint x="1043" y="830" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-32" value="Получение ставок" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="4rLq8Yx-IRY9oKg1ClHN-31">
+          <mxGeometry x="0.2457" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-35" value="&lt;div&gt;&lt;font style=&quot;font-family: Arial; color: rgb(0, 0, 0); direction: ltr; letter-spacing: 0px; line-height: 120%; opacity: 1;&quot;&gt;Backend for frontend&lt;br&gt;ASP.NET&lt;/font&gt;&lt;/div&gt;" style="verticalAlign=middle;align=center;overflow=width;vsdxID=5;fillColor=#e3ebff;gradientColor=none;shape=stencil(vVNBDsIgEHwNRwxCjHqu+g9iaUtEaBa09fdSwdpi9dBDb8vOwOwsGcQyW/FaIEqsA3MRjcxdhdgBUSp1JUA6XyF2RCwrDIgSzE3n4VzzjtlVV3PvXmjDPdLdoOQRTrvtavNqnAKXw9mDELkBIhDJaxrJZIy/YRLfbjFvpcVgHHfS6JGu4lAK7GVwoXg5gmwjRP3VjoMpqQcm9tPKs0z0Y6crWcBHqt0PN8tJspXFfmNKdpaBH8tYwML/VPjiE6dCKhXSOMTT+PlWiC47PgE=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1280" y="1010" width="211" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="4rLq8Yx-IRY9oKg1ClHN-36" target="4rLq8Yx-IRY9oKg1ClHN-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-41" value="Сохранение заявки" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="4rLq8Yx-IRY9oKg1ClHN-40">
+          <mxGeometry x="-0.012" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-36" value="&lt;div&gt;&lt;font style=&quot;font-family: Arial; color: rgb(0, 0, 0); direction: ltr; letter-spacing: 0px; line-height: 120%; opacity: 1;&quot;&gt;Backend АРМ&lt;br&gt;ASP.NET&lt;/font&gt;&lt;/div&gt;" style="verticalAlign=middle;align=center;overflow=width;vsdxID=5;fillColor=#e3ebff;gradientColor=none;shape=stencil(vVNBDsIgEHwNRwxCjHqu+g9iaUtEaBa09fdSwdpi9dBDb8vOwOwsGcQyW/FaIEqsA3MRjcxdhdgBUSp1JUA6XyF2RCwrDIgSzE3n4VzzjtlVV3PvXmjDPdLdoOQRTrvtavNqnAKXw9mDELkBIhDJaxrJZIy/YRLfbjFvpcVgHHfS6JGu4lAK7GVwoXg5gmwjRP3VjoMpqQcm9tPKs0z0Y6crWcBHqt0PN8tJspXFfmNKdpaBH8tYwML/VPjiE6dCKhXSOMTT+PlWiC47PgE=);strokeColor=none;spacingTop=-3;spacingBottom=-3;spacingLeft=-3;spacingRight=-3;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="1260" y="990" width="211" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-37" value="" style="shape=image;verticalLabelPosition=bottom;verticalAlign=top;imageAspect=0;aspect=fixed;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHN0cm9rZS13aWR0aD0iLjUwMSIgc3Ryb2tlLWxpbmVqb2luPSJiZXZlbCIgZmlsbC1ydWxlPSJldmVub2RkIiBvdmVyZmxvdz0idmlzaWJsZSIgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiB2aWV3Qm94PSIwIDAgMzIgMzIiPjxjaXJjbGUgdHJhbnNmb3JtPSJtYXRyaXgoMCAtMSAtMSAwIDAgMCkiIGZpbGw9IiM1MjgyZmYiIGN4PSItMTYiIGN5PSItMTYiIHI9IjE2IiBmb250LXNpemU9IjE2IiBmb250LWZhbWlseT0iVGltZXMgTmV3IFJvbWFuIi8+PHBhdGggZD0iTTguMDU2IDIwbDIuMDg0LTkuMDAyaDIuMjA3bDIuMDc3IDkuMDAxaC0xLjgxNmwtLjM2My0xLjk0NUgxMC4yNWwtLjM3NyAxLjk0NWgtLjkwNHptMy4yMDMtNy4zMThsLS43NiA0LjAzMWgxLjUwNWwtLjc0NC00LjAzek0xNS4zNTkgMjB2LTkuMDAyaDIuMjUyYzEuMDQ0IDAgMS43ODguMjA0IDIuMjMzLjYxMi40NDUuNDA4LjY2OCAxLjA5LjY2OCAyLjA0OCAwIDEuMDg0LS4yMjQgMS44MTUtLjY3NSAyLjE5MS0uNDQ5LjM3Ni0xLjMyMS41NjQtMi42MTYuNTY0aC0uMjUzVjIwem0zLjIyNC01LjIxNGMuMTc3LS4xODIuMjY2LS41NS4yNjYtMS4xMDIgMC0uNTE2LS4wOTItLjg2Ni0uMjc2LTEuMDUzLS4xODUtLjE4OC0uNTMzLS4yOC0xLjA0Ni0uMjhoLS41NTl2Mi43MWguNTU5Yy41MjYgMCAuODc4LS4wOSAxLjA1Ni0uMjc1ek0yMiAyMHYtOS4wMDJoMS43OTJ2OS4wMDFIMjIuOXoiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtZmFtaWx5PSJUaW1lcyBOZXcgUm9tYW4iIGZpbGw9IiNmZmYiIGZpbGwtcnVsZT0ibm9uemVybyIvPjwvc3ZnPg==;" vertex="1" parent="1">
+          <mxGeometry x="1260" y="990" width="32" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1.004;entryY=0.491;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="4rLq8Yx-IRY9oKg1ClHN-30" target="4rLq8Yx-IRY9oKg1ClHN-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-39" value="Получение заявки" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="4rLq8Yx-IRY9oKg1ClHN-38">
+          <mxGeometry x="-0.3088" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4rLq8Yx-IRY9oKg1ClHN-42" value="MySal" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
+          <mxGeometry x="1310" y="1120" width="60" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
